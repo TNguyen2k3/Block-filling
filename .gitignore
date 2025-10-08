@@ -64,6 +64,7 @@ Thumbs.db
 *.zip
 WindowBuild/
 Submit_folder/
+
 .utmp
 
 # Crash / debug

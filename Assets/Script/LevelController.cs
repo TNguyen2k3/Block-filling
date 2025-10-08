@@ -30,7 +30,7 @@ public class LevelController : MonoBehaviour
         for (int i = 0; i < _levelTarget.Count; i++)
         {
             Debug.Log($"Target {i}: Color={_levelTarget[i].BlockColor}, Number={_levelTarget[i].Number}");
-            GameObject cube = Instantiate(_cubePrefab, new Vector3(i * 2.0f, GameManager.Instance.LevelData.gridSize.y * 2.1f + 2, 0), Quaternion.identity);
+            GameObject cube = Instantiate(_cubePrefab, new Vector3(i * 2.0f + 1, GameManager.Instance.LevelData.gridSize.y * 2.1f + 2, 0), Quaternion.identity);
             cube.GetComponent<Renderer>().material.color = ColorPool.allColors[_levelTarget[i].BlockColor];
             cube.transform.GetChild(0).GetChild(0).GetComponent<TMP_Text>().text = _levelTarget[i].Number.ToString(); // get TMP_Text component
             cube.transform.GetChild(0).GetChild(0).GetComponent<TMP_Text>().color = Color.white - ColorPool.allColors[_levelTarget[i].BlockColor] + new Color(0, 0, 0, 1); // get TMP_Text color
